@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:46:03+00:00",
+ "generated": "2026-12-03T09:02:50+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -12,7 +12,7 @@
     "since": "2026-09-17"
    },
    "data_date": "2026-12-02",
-   "last_ok": "2026-12-02T13:45:48+00:00"
+   "last_ok": "2026-12-03T09:02:14+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -22,8 +22,8 @@
     "since": "2026-10-23",
     "previous": 37.0
    },
-   "data_date": "2026-12-02",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "data_date": "2026-12-03",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   },
   "ticari": {
@@ -36,7 +36,7 @@
     "previous_date": "2026-11-13"
    },
    "data_date": "2026-11-20",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-11-13"
    },
    "data_date": "2026-11-20",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   },
   "konut": {
@@ -62,7 +62,7 @@
     "previous_date": "2026-11-13"
    },
    "data_date": "2026-11-20",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   },
   "tcmb_usd": {
@@ -73,19 +73,15 @@
     "sell": 50.8592
    },
    "data_date": "2026-12-02",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   },
   "eurusd": {
    "label": "EUR/USD (ECB)",
    "url": "https://data-api.ecb.europa.eu",
    "payload": {
-    "last": 1.0907,
+    "last": 1.0856,
     "recent": [
-     [
-      "2026-11-25",
-      1.0935
-     ],
      [
       "2026-11-26",
       1.0975
@@ -101,11 +97,15 @@
      [
       "2026-12-01",
       1.0907
+     ],
+     [
+      "2026-12-02",
+      1.0856
      ]
     ]
    },
-   "data_date": "2026-12-01",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "data_date": "2026-12-02",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   },
   "vix": {
@@ -114,11 +114,6 @@
    "error": null,
    "payload": {
     "days": [
-     {
-      "date": "2026-11-24",
-      "value": 26.36,
-      "change": -0.26
-     },
      {
       "date": "2026-11-25",
       "value": 28.29,
@@ -138,24 +133,29 @@
       "date": "2026-11-30",
       "value": 21.96,
       "change": -1.85
+     },
+     {
+      "date": "2026-12-01",
+      "value": 19.26,
+      "change": -2.7
      }
     ],
     "direction": "asagi"
    },
-   "data_date": "2026-11-30",
-   "last_ok": "2026-12-02T13:45:48+00:00"
+   "data_date": "2026-12-01",
+   "last_ok": "2026-12-03T09:02:14+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
    "url": "https://fred.stlouisfed.org/series/SP500",
    "error": null,
    "payload": {
-    "price": 7344.73,
-    "ema9": 7280.062732449402,
-    "ema14": 7322.4870719515975,
+    "price": 7401.26,
+    "ema9": 7324.164148767618,
+    "ema14": 7342.432511821422,
     "above": false,
     "state": "dusus",
-    "held": 30,
+    "held": 32,
     "teyit_gun": 3,
     "cross": {
      "date": "2026-10-19",
@@ -166,22 +166,22 @@
      "dir": "yukari"
     },
     "n_obs": 400,
-    "first_date": "2025-04-29",
+    "first_date": "2025-05-01",
     "freq": "günlük kapanış (FRED SP500)"
    },
-   "data_date": "2026-11-30",
-   "last_ok": "2026-12-02T13:45:48+00:00"
+   "data_date": "2026-12-02",
+   "last_ok": "2026-12-03T09:02:14+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
    "url": "https://altinapi.com",
    "payload": {
-    "buy": 50.8265,
-    "sell": 50.9166,
-    "snapshot_utc": "2026-12-02T04:28+00:00"
+    "buy": 50.85,
+    "sell": 50.907,
+    "snapshot_utc": "2026-12-03T09:02+00:00"
    },
-   "data_date": "2026-12-02",
-   "last_ok": "2026-12-02T04:28:19+00:00",
+   "data_date": "2026-12-03",
+   "last_ok": "2026-12-03T09:02:50+00:00",
    "error": null
   },
   "dth": {
@@ -225,7 +225,7 @@
     ]
    },
    "data_date": "2026-11-20",
-   "last_ok": "2026-12-02T13:45:48+00:00",
+   "last_ok": "2026-12-03T09:02:14+00:00",
    "error": null
   }
  },
@@ -233,7 +233,7 @@
   "altin_requests": {
    "2026-10": 8,
    "2026-11": 21,
-   "2026-12": 2
+   "2026-12": 3
   }
  }
 }
