@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:57:13+00:00",
+ "generated": "2026-12-04T21:28:07+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -12,7 +12,7 @@
     "since": "2026-09-17"
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-04T15:56:59+00:00"
+   "last_ok": "2026-12-04T21:27:52+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -23,7 +23,7 @@
     "previous": 37.0
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   },
   "ticari": {
@@ -36,7 +36,7 @@
     "previous_date": "2026-11-20"
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-11-20"
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   },
   "konut": {
@@ -62,7 +62,7 @@
     "previous_date": "2026-11-20"
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   },
   "tcmb_usd": {
@@ -73,7 +73,7 @@
     "sell": 50.8999
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   },
   "eurusd": {
@@ -105,7 +105,7 @@
     ]
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   },
   "vix": {
@@ -143,19 +143,19 @@
     "direction": "asagi"
    },
    "data_date": "2026-12-03",
-   "last_ok": "2026-12-04T15:56:59+00:00"
+   "last_ok": "2026-12-04T21:27:52+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
    "url": "https://fred.stlouisfed.org/series/SP500",
    "error": null,
    "payload": {
-    "price": 7401.26,
-    "ema9": 7324.164148767618,
-    "ema14": 7342.432511821422,
+    "price": 7405.98,
+    "ema9": 7340.527319014094,
+    "ema14": 7350.905510245232,
     "above": false,
     "state": "dusus",
-    "held": 32,
+    "held": 33,
     "teyit_gun": 3,
     "cross": {
      "date": "2026-10-19",
@@ -166,11 +166,11 @@
      "dir": "yukari"
     },
     "n_obs": 400,
-    "first_date": "2025-05-01",
+    "first_date": "2025-05-02",
     "freq": "günlük kapanış (FRED SP500)"
    },
-   "data_date": "2026-12-02",
-   "last_ok": "2026-12-04T15:56:59+00:00"
+   "data_date": "2026-12-03",
+   "last_ok": "2026-12-04T21:27:52+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
@@ -225,7 +225,7 @@
     ]
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-04T15:56:59+00:00",
+   "last_ok": "2026-12-04T21:27:52+00:00",
    "error": null
   }
  },
