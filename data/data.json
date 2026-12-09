@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T01:46:26+00:00",
+ "generated": "2026-12-09T22:26:37+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -11,8 +11,8 @@
     "previous_upper": 3.75,
     "since": "2026-09-17"
    },
-   "data_date": "2026-12-08",
-   "last_ok": "2026-12-09T01:46:12+00:00"
+   "data_date": "2026-12-09",
+   "last_ok": "2026-12-09T22:26:24+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -23,7 +23,7 @@
     "previous": 37.0
    },
    "data_date": "2026-12-09",
-   "last_ok": "2026-12-09T01:46:12+00:00",
+   "last_ok": "2026-12-09T22:26:24+00:00",
    "error": null
   },
   "ticari": {
@@ -36,7 +36,7 @@
     "previous_date": "2026-11-20"
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-09T01:46:12+00:00",
+   "last_ok": "2026-12-09T22:26:24+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-11-20"
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-09T01:46:12+00:00",
+   "last_ok": "2026-12-09T22:26:24+00:00",
    "error": null
   },
   "konut": {
@@ -62,30 +62,26 @@
     "previous_date": "2026-11-20"
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-09T01:46:12+00:00",
+   "last_ok": "2026-12-09T22:26:24+00:00",
    "error": null
   },
   "tcmb_usd": {
    "label": "TCMB USD kuru",
    "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
    "payload": {
-    "buy": 50.955,
-    "sell": 51.0468
+    "buy": 50.9776,
+    "sell": 51.0695
    },
-   "data_date": "2026-12-08",
-   "last_ok": "2026-12-09T01:46:12+00:00",
+   "data_date": "2026-12-09",
+   "last_ok": "2026-12-09T22:26:24+00:00",
    "error": null
   },
   "eurusd": {
    "label": "EUR/USD (ECB)",
    "url": "https://data-api.ecb.europa.eu",
    "payload": {
-    "last": 1.0846,
+    "last": 1.088,
     "recent": [
-     [
-      "2026-12-02",
-      1.0856
-     ],
      [
       "2026-12-03",
       1.0827
@@ -101,12 +97,16 @@
      [
       "2026-12-08",
       1.0846
+     ],
+     [
+      "2026-12-09",
+      1.088
      ]
     ]
    },
-   "data_date": "2026-12-08",
-   "last_ok": "2026-12-09T00:01:52+00:00",
-   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=30&format=jsondata"
+   "data_date": "2026-12-09",
+   "last_ok": "2026-12-09T22:26:24+00:00",
+   "error": null
   },
   "vix": {
    "label": "VIX",
@@ -114,11 +114,6 @@
    "error": null,
    "payload": {
     "days": [
-     {
-      "date": "2026-12-01",
-      "value": 19.08,
-      "change": -2.77
-     },
      {
       "date": "2026-12-02",
       "value": 18.21,
@@ -138,24 +133,29 @@
       "date": "2026-12-07",
       "value": 23.26,
       "change": 1.59
+     },
+     {
+      "date": "2026-12-08",
+      "value": 21.83,
+      "change": -1.43
      }
     ],
     "direction": "yukari"
    },
-   "data_date": "2026-12-07",
-   "last_ok": "2026-12-09T01:46:12+00:00"
+   "data_date": "2026-12-08",
+   "last_ok": "2026-12-09T22:26:24+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
    "url": "https://fred.stlouisfed.org/series/SP500",
    "error": null,
    "payload": {
-    "price": 7222.54,
-    "ema9": 7309.976684169021,
-    "ema14": 7327.569116584197,
+    "price": 7257.08,
+    "ema9": 7299.397347335217,
+    "ema14": 7318.170567706305,
     "above": false,
     "state": "dusus",
-    "held": 35,
+    "held": 36,
     "teyit_gun": 3,
     "cross": {
      "date": "2026-10-19",
@@ -166,11 +166,11 @@
      "dir": "yukari"
     },
     "n_obs": 400,
-    "first_date": "2025-05-06",
+    "first_date": "2025-05-07",
     "freq": "günlük kapanış (FRED SP500)"
    },
-   "data_date": "2026-12-07",
-   "last_ok": "2026-12-09T01:46:12+00:00"
+   "data_date": "2026-12-08",
+   "last_ok": "2026-12-09T22:26:24+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
@@ -225,7 +225,7 @@
     ]
    },
    "data_date": "2026-11-27",
-   "last_ok": "2026-12-09T01:46:12+00:00",
+   "last_ok": "2026-12-09T22:26:24+00:00",
    "error": null
   }
  },
