@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:12:20+00:00",
+ "generated": "2026-12-11T00:10:15+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -12,7 +12,7 @@
     "since": "2026-09-17"
    },
    "data_date": "2026-12-09",
-   "last_ok": "2026-12-10T06:12:03+00:00"
+   "last_ok": "2026-12-11T00:10:03+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -22,70 +22,66 @@
     "since": "2026-10-23",
     "previous": 37.0
    },
-   "data_date": "2026-12-10",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-11",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   },
   "ticari": {
    "label": "Ticari kredi faizi",
    "url": "https://evds3.tcmb.gov.tr",
    "payload": {
-    "value": 49.41,
+    "value": 52.89,
     "series": "TP.KTF17",
-    "previous": 51.73,
-    "previous_date": "2026-11-20"
+    "previous": 49.41,
+    "previous_date": "2026-11-27"
    },
-   "data_date": "2026-11-27",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-04",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   },
   "ihtiyac": {
    "label": "İhtiyaç kredisi faizi",
    "url": "https://evds3.tcmb.gov.tr",
    "payload": {
-    "value": 59.42,
+    "value": 60.6,
     "series": "TP.KTF10",
-    "previous": 59.26,
-    "previous_date": "2026-11-20"
+    "previous": 59.42,
+    "previous_date": "2026-11-27"
    },
-   "data_date": "2026-11-27",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-04",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   },
   "konut": {
    "label": "Konut kredisi faizi",
    "url": "https://evds3.tcmb.gov.tr",
    "payload": {
-    "value": 41.15,
+    "value": 41.1,
     "series": "TP.KTF12",
-    "previous": 41.4,
-    "previous_date": "2026-11-20"
+    "previous": 41.15,
+    "previous_date": "2026-11-27"
    },
-   "data_date": "2026-11-27",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-04",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   },
   "tcmb_usd": {
    "label": "TCMB USD kuru",
    "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
    "payload": {
-    "buy": 50.9776,
-    "sell": 51.0695
+    "buy": 51.0035,
+    "sell": 51.0954
    },
-   "data_date": "2026-12-09",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-10",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   },
   "eurusd": {
    "label": "EUR/USD (ECB)",
    "url": "https://data-api.ecb.europa.eu",
    "payload": {
-    "last": 1.088,
+    "last": 1.0855,
     "recent": [
-     [
-      "2026-12-03",
-      1.0827
-     ],
      [
       "2026-12-04",
       1.0801
@@ -101,11 +97,15 @@
      [
       "2026-12-09",
       1.088
+     ],
+     [
+      "2026-12-10",
+      1.0855
      ]
     ]
    },
-   "data_date": "2026-12-09",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-10",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   },
   "vix": {
@@ -114,11 +114,6 @@
    "error": null,
    "payload": {
     "days": [
-     {
-      "date": "2026-12-02",
-      "value": 18.21,
-      "change": -0.87
-     },
      {
       "date": "2026-12-03",
       "value": 18.46,
@@ -138,24 +133,29 @@
       "date": "2026-12-08",
       "value": 21.83,
       "change": -1.43
+     },
+     {
+      "date": "2026-12-09",
+      "value": 20.73,
+      "change": -1.1
      }
     ],
     "direction": "yukari"
    },
-   "data_date": "2026-12-08",
-   "last_ok": "2026-12-10T06:12:03+00:00"
+   "data_date": "2026-12-09",
+   "last_ok": "2026-12-11T00:10:03+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
    "url": "https://fred.stlouisfed.org/series/SP500",
    "error": null,
    "payload": {
-    "price": 7257.08,
-    "ema9": 7299.397347335217,
-    "ema14": 7318.170567706305,
+    "price": 7258.07,
+    "ema9": 7291.131877868174,
+    "ema14": 7310.157158678798,
     "above": false,
     "state": "dusus",
-    "held": 36,
+    "held": 37,
     "teyit_gun": 3,
     "cross": {
      "date": "2026-10-19",
@@ -166,22 +166,22 @@
      "dir": "yukari"
     },
     "n_obs": 400,
-    "first_date": "2025-05-07",
+    "first_date": "2025-05-08",
     "freq": "günlük kapanış (FRED SP500)"
    },
-   "data_date": "2026-12-08",
-   "last_ok": "2026-12-10T06:12:03+00:00"
+   "data_date": "2026-12-09",
+   "last_ok": "2026-12-11T00:10:03+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
    "url": "https://altinapi.com",
    "payload": {
-    "buy": 51.0548,
-    "sell": 51.1239,
-    "snapshot_utc": "2026-12-10T04:04+00:00"
+    "buy": 51.109,
+    "sell": 51.203,
+    "snapshot_utc": "2026-12-11T00:10+00:00"
    },
-   "data_date": "2026-12-10",
-   "last_ok": "2026-12-10T04:04:44+00:00",
+   "data_date": "2026-12-11",
+   "last_ok": "2026-12-11T00:10:15+00:00",
    "error": null
   },
   "dth": {
@@ -189,43 +189,43 @@
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/173b7dec-d6c6-4727-9f51-82e0f4138560/Para_Banka.pdf?MOD=AJPERES",
    "payload": {
     "dates": [
+     "2026-12-04",
      "2026-11-27",
      "2026-11-20",
      "2026-11-13",
-     "2026-11-06",
-     "2026-10-30"
+     "2026-11-06"
     ],
     "total": [
-     223882,
-     222123,
+     223072,
+     223889,
+     222124,
      228642,
-     227102,
-     223807
+     227102
     ],
     "gercek": [
-     133436,
+     133040,
+     133437,
      131760,
      136712,
-     139851,
-     137585
+     139851
     ],
     "tuzel": [
-     90446,
-     90363,
+     90031,
+     90452,
+     90364,
      91930,
-     87252,
-     86222
+     87252
     ],
     "adj": [
-     808,
-     -819,
+     -132,
+     814,
+     -818,
      5162,
-     1492,
-     585
+     1492
     ]
    },
-   "data_date": "2026-11-27",
-   "last_ok": "2026-12-10T06:12:03+00:00",
+   "data_date": "2026-12-04",
+   "last_ok": "2026-12-11T00:10:03+00:00",
    "error": null
   }
  },
@@ -233,7 +233,7 @@
   "altin_requests": {
    "2026-10": 8,
    "2026-11": 21,
-   "2026-12": 8
+   "2026-12": 9
   }
  }
 }
