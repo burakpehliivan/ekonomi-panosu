@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:40:09+00:00",
+ "generated": "2026-12-16T17:57:42+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -11,8 +11,8 @@
     "previous_upper": 4.0,
     "since": "2026-12-10"
    },
-   "data_date": "2026-12-15",
-   "last_ok": "2026-12-16T07:39:51+00:00"
+   "data_date": "2026-12-16",
+   "last_ok": "2026-12-16T17:57:26+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -23,7 +23,7 @@
     "previous": 37.0
    },
    "data_date": "2026-12-16",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   },
   "ticari": {
@@ -36,7 +36,7 @@
     "previous_date": "2026-11-27"
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-11-27"
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   },
   "konut": {
@@ -62,30 +62,26 @@
     "previous_date": "2026-11-27"
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   },
   "tcmb_usd": {
    "label": "TCMB USD kuru",
    "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
    "payload": {
-    "buy": 51.1632,
-    "sell": 51.2554
+    "buy": 51.1883,
+    "sell": 51.2805
    },
-   "data_date": "2026-12-15",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "data_date": "2026-12-16",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   },
   "eurusd": {
    "label": "EUR/USD (ECB)",
    "url": "https://data-api.ecb.europa.eu",
    "payload": {
-    "last": 1.0733,
+    "last": 1.0704,
     "recent": [
-     [
-      "2026-12-09",
-      1.088
-     ],
      [
       "2026-12-10",
       1.0855
@@ -101,11 +97,15 @@
      [
       "2026-12-15",
       1.0733
+     ],
+     [
+      "2026-12-16",
+      1.0704
      ]
     ]
    },
-   "data_date": "2026-12-15",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "data_date": "2026-12-16",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   },
   "vix": {
@@ -114,11 +114,6 @@
    "error": null,
    "payload": {
     "days": [
-     {
-      "date": "2026-12-08",
-      "value": 21.83,
-      "change": -1.43
-     },
      {
       "date": "2026-12-09",
       "value": 20.73,
@@ -138,12 +133,17 @@
       "date": "2026-12-14",
       "value": 24.61,
       "change": 1.36
+     },
+     {
+      "date": "2026-12-15",
+      "value": 25.4,
+      "change": 0.79
      }
     ],
     "direction": "yukari"
    },
-   "data_date": "2026-12-14",
-   "last_ok": "2026-12-16T07:39:51+00:00"
+   "data_date": "2026-12-15",
+   "last_ok": "2026-12-16T17:57:26+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
@@ -170,7 +170,7 @@
     "freq": "günlük kapanış (FRED SP500)"
    },
    "data_date": "2026-12-15",
-   "last_ok": "2026-12-16T07:39:51+00:00"
+   "last_ok": "2026-12-16T17:57:26+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
@@ -225,7 +225,7 @@
     ]
    },
    "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T07:39:51+00:00",
+   "last_ok": "2026-12-16T17:57:26+00:00",
    "error": null
   }
  },
