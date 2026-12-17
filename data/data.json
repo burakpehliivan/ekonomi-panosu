@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:59:18+00:00",
+ "generated": "2026-12-17T14:21:48+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -11,8 +11,8 @@
     "previous_upper": 4.0,
     "since": "2026-12-10"
    },
-   "data_date": "2026-12-16",
-   "last_ok": "2026-12-16T22:59:06+00:00"
+   "data_date": "2026-12-17",
+   "last_ok": "2026-12-17T14:21:32+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -22,58 +22,58 @@
     "since": "2026-10-23",
     "previous": 37.0
    },
-   "data_date": "2026-12-16",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "data_date": "2026-12-17",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   },
   "ticari": {
    "label": "Ticari kredi faizi",
    "url": "https://evds3.tcmb.gov.tr",
    "payload": {
-    "value": 52.89,
+    "value": 51.38,
     "series": "TP.KTF17",
-    "previous": 49.41,
-    "previous_date": "2026-11-27"
+    "previous": 52.89,
+    "previous_date": "2026-12-04"
    },
-   "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "data_date": "2026-12-11",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   },
   "ihtiyac": {
    "label": "İhtiyaç kredisi faizi",
    "url": "https://evds3.tcmb.gov.tr",
    "payload": {
-    "value": 60.6,
+    "value": 61.04,
     "series": "TP.KTF10",
-    "previous": 59.42,
-    "previous_date": "2026-11-27"
+    "previous": 60.6,
+    "previous_date": "2026-12-04"
    },
-   "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "data_date": "2026-12-11",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   },
   "konut": {
    "label": "Konut kredisi faizi",
    "url": "https://evds3.tcmb.gov.tr",
    "payload": {
-    "value": 41.1,
+    "value": 41.34,
     "series": "TP.KTF12",
-    "previous": 41.15,
-    "previous_date": "2026-11-27"
+    "previous": 41.1,
+    "previous_date": "2026-12-04"
    },
-   "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "data_date": "2026-12-11",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   },
   "tcmb_usd": {
    "label": "TCMB USD kuru",
    "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
    "payload": {
-    "buy": 51.1883,
-    "sell": 51.2805
+    "buy": 51.2131,
+    "sell": 51.3053
    },
-   "data_date": "2026-12-16",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "data_date": "2026-12-17",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   },
   "eurusd": {
@@ -105,7 +105,7 @@
     ]
    },
    "data_date": "2026-12-16",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   },
   "vix": {
@@ -143,19 +143,19 @@
     "direction": "yukari"
    },
    "data_date": "2026-12-15",
-   "last_ok": "2026-12-16T22:59:06+00:00"
+   "last_ok": "2026-12-17T14:21:32+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
    "url": "https://fred.stlouisfed.org/series/SP500",
    "error": null,
    "payload": {
-    "price": 6893.46,
-    "ema9": 7108.710945174806,
-    "ema14": 7169.662362252349,
+    "price": 6974.08,
+    "ema9": 7081.784756139845,
+    "ema14": 7143.584713952036,
     "above": false,
     "state": "dusus",
-    "held": 41,
+    "held": 42,
     "teyit_gun": 3,
     "cross": {
      "date": "2026-10-19",
@@ -166,22 +166,22 @@
      "dir": "yukari"
     },
     "n_obs": 400,
-    "first_date": "2025-05-14",
+    "first_date": "2025-05-15",
     "freq": "günlük kapanış (FRED SP500)"
    },
-   "data_date": "2026-12-15",
-   "last_ok": "2026-12-16T22:59:06+00:00"
+   "data_date": "2026-12-16",
+   "last_ok": "2026-12-17T14:21:32+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
    "url": "https://altinapi.com",
    "payload": {
-    "buy": 51.232,
-    "sell": 51.287,
-    "snapshot_utc": "2026-12-16T02:56+00:00"
+    "buy": 51.268,
+    "sell": 51.319,
+    "snapshot_utc": "2026-12-17T14:21+00:00"
    },
-   "data_date": "2026-12-16",
-   "last_ok": "2026-12-16T02:56:46+00:00",
+   "data_date": "2026-12-17",
+   "last_ok": "2026-12-17T14:21:48+00:00",
    "error": null
   },
   "dth": {
@@ -189,43 +189,43 @@
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/173b7dec-d6c6-4727-9f51-82e0f4138560/Para_Banka.pdf?MOD=AJPERES",
    "payload": {
     "dates": [
+     "2026-12-11",
      "2026-12-04",
      "2026-11-27",
      "2026-11-20",
-     "2026-11-13",
-     "2026-11-06"
+     "2026-11-13"
     ],
     "total": [
-     223072,
+     224004,
+     223051,
      223889,
-     222124,
-     228642,
-     227102
+     222126,
+     228645
     ],
     "gercek": [
-     133040,
+     133630,
+     133043,
      133437,
      131760,
-     136712,
-     139851
+     136712
     ],
     "tuzel": [
-     90031,
+     90375,
+     90007,
      90452,
-     90364,
-     91930,
-     87252
+     90366,
+     91933
     ],
     "adj": [
-     -132,
-     814,
-     -818,
-     5162,
-     1492
+     400,
+     -153,
+     811,
+     -820,
+     5160
     ]
    },
-   "data_date": "2026-12-04",
-   "last_ok": "2026-12-16T22:59:06+00:00",
+   "data_date": "2026-12-11",
+   "last_ok": "2026-12-17T14:21:32+00:00",
    "error": null
   }
  },
@@ -233,7 +233,7 @@
   "altin_requests": {
    "2026-10": 8,
    "2026-11": 21,
-   "2026-12": 11
+   "2026-12": 12
   }
  }
 }
