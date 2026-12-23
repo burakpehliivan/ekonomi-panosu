@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:33:56+00:00",
+ "generated": "2026-12-23T21:12:50+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -12,7 +12,7 @@
     "since": "2026-12-10"
    },
    "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T19:33:43+00:00"
+   "last_ok": "2026-12-23T21:12:41+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -24,7 +24,7 @@
    },
    "data_date": "2026-12-23",
    "last_ok": "2026-12-23T19:33:43+00:00",
-   "error": null
+   "error": "SSLError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certific"
   },
   "ticari": {
    "label": "Ticari kredi faizi",
@@ -36,7 +36,7 @@
     "previous_date": "2026-12-04"
    },
    "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T19:33:43+00:00",
+   "last_ok": "2026-12-23T21:12:41+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-12-04"
    },
    "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T19:33:43+00:00",
+   "last_ok": "2026-12-23T21:12:41+00:00",
    "error": null
   },
   "konut": {
@@ -62,7 +62,7 @@
     "previous_date": "2026-12-04"
    },
    "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T19:33:43+00:00",
+   "last_ok": "2026-12-23T21:12:41+00:00",
    "error": null
   },
   "tcmb_usd": {
@@ -74,7 +74,7 @@
    },
    "data_date": "2026-12-23",
    "last_ok": "2026-12-23T19:33:43+00:00",
-   "error": null
+   "error": "SSLError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /kurlar/today.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
   },
   "eurusd": {
    "label": "EUR/USD (ECB)",
@@ -105,7 +105,7 @@
     ]
    },
    "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T19:33:43+00:00",
+   "last_ok": "2026-12-23T21:12:41+00:00",
    "error": null
   },
   "vix": {
@@ -143,7 +143,7 @@
     "direction": "asagi"
    },
    "data_date": "2026-12-22",
-   "last_ok": "2026-12-23T19:33:43+00:00"
+   "last_ok": "2026-12-23T21:12:41+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
@@ -170,7 +170,7 @@
     "freq": "günlük kapanış (FRED SP500)"
    },
    "data_date": "2026-12-22",
-   "last_ok": "2026-12-23T19:33:43+00:00"
+   "last_ok": "2026-12-23T21:12:41+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
@@ -226,7 +226,7 @@
    },
    "data_date": "2026-12-11",
    "last_ok": "2026-12-23T19:33:43+00:00",
-   "error": null
+   "error": "SSLError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps/wcm/connect/173b7dec-d6c6-4727-9f51-82e0f4138560/Para_Banka.pdf?MOD=AJPERES (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get "
   }
  },
  "meta": {
