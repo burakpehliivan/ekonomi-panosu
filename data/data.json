@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:12:50+00:00",
+ "generated": "2026-12-24T14:50:37+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
@@ -11,8 +11,8 @@
     "previous_upper": 4.0,
     "since": "2026-12-10"
    },
-   "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T21:12:41+00:00"
+   "data_date": "2026-12-24",
+   "last_ok": "2026-12-24T14:50:19+00:00"
   },
   "policy": {
    "label": "TCMB politika faizi (1 hafta repo)",
@@ -22,9 +22,9 @@
     "since": "2026-10-23",
     "previous": 37.0
    },
-   "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T19:33:43+00:00",
-   "error": "SSLError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certific"
+   "data_date": "2026-12-24",
+   "last_ok": "2026-12-24T14:50:19+00:00",
+   "error": null
   },
   "ticari": {
    "label": "Ticari kredi faizi",
@@ -36,7 +36,7 @@
     "previous_date": "2026-12-04"
    },
    "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T21:12:41+00:00",
+   "last_ok": "2026-12-24T14:50:19+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-12-04"
    },
    "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T21:12:41+00:00",
+   "last_ok": "2026-12-24T14:50:19+00:00",
    "error": null
   },
   "konut": {
@@ -62,19 +62,19 @@
     "previous_date": "2026-12-04"
    },
    "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T21:12:41+00:00",
+   "last_ok": "2026-12-24T14:50:19+00:00",
    "error": null
   },
   "tcmb_usd": {
    "label": "TCMB USD kuru",
    "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
    "payload": {
-    "buy": 51.3992,
-    "sell": 51.4918
+    "buy": 51.4146,
+    "sell": 51.5072
    },
-   "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T19:33:43+00:00",
-   "error": "SSLError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /kurlar/today.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+   "data_date": "2026-12-24",
+   "last_ok": "2026-12-24T14:50:19+00:00",
+   "error": null
   },
   "eurusd": {
    "label": "EUR/USD (ECB)",
@@ -105,7 +105,7 @@
     ]
    },
    "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T21:12:41+00:00",
+   "last_ok": "2026-12-24T14:50:19+00:00",
    "error": null
   },
   "vix": {
@@ -114,11 +114,6 @@
    "error": null,
    "payload": {
     "days": [
-     {
-      "date": "2026-12-16",
-      "value": 23.77,
-      "change": -1.63
-     },
      {
       "date": "2026-12-17",
       "value": 20.38,
@@ -138,24 +133,29 @@
       "date": "2026-12-22",
       "value": 17.35,
       "change": 0.35
+     },
+     {
+      "date": "2026-12-23",
+      "value": 15.68,
+      "change": -1.67
      }
     ],
     "direction": "asagi"
    },
-   "data_date": "2026-12-22",
-   "last_ok": "2026-12-23T21:12:41+00:00"
+   "data_date": "2026-12-23",
+   "last_ok": "2026-12-24T14:50:19+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
    "url": "https://fred.stlouisfed.org/series/SP500",
    "error": null,
    "payload": {
-    "price": 7318.07,
-    "ema9": 7211.680716114881,
-    "ema14": 7211.004148448082,
+    "price": 7378.44,
+    "ema9": 7245.032572891905,
+    "ema14": 7233.328928655004,
     "above": true,
     "state": "teyit_bekliyor",
-    "held": 1,
+    "held": 2,
     "teyit_gun": 3,
     "cross": {
      "date": "2026-12-22",
@@ -166,22 +166,22 @@
      "dir": "asagi"
     },
     "n_obs": 400,
-    "first_date": "2025-05-21",
+    "first_date": "2025-05-22",
     "freq": "günlük kapanış (FRED SP500)"
    },
-   "data_date": "2026-12-22",
-   "last_ok": "2026-12-23T21:12:41+00:00"
+   "data_date": "2026-12-23",
+   "last_ok": "2026-12-24T14:50:19+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
    "url": "https://altinapi.com",
    "payload": {
-    "buy": 51.487,
-    "sell": 51.547,
-    "snapshot_utc": "2026-12-23T14:53+00:00"
+    "buy": 51.373,
+    "sell": 51.482,
+    "snapshot_utc": "2026-12-24T14:50+00:00"
    },
-   "data_date": "2026-12-23",
-   "last_ok": "2026-12-23T14:53:07+00:00",
+   "data_date": "2026-12-24",
+   "last_ok": "2026-12-24T14:50:37+00:00",
    "error": null
   },
   "dth": {
@@ -189,51 +189,51 @@
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/173b7dec-d6c6-4727-9f51-82e0f4138560/Para_Banka.pdf?MOD=AJPERES",
    "payload": {
     "dates": [
+     "2026-12-18",
      "2026-12-11",
      "2026-12-04",
      "2026-11-27",
-     "2026-11-20",
-     "2026-11-13"
+     "2026-11-20"
     ],
     "total": [
+     223867,
      224004,
      223051,
      223889,
-     222126,
-     228645
+     222126
     ],
     "gercek": [
+     132315,
      133630,
      133043,
      133437,
-     131760,
-     136712
+     131760
     ],
     "tuzel": [
+     91551,
      90375,
      90007,
      90452,
-     90366,
-     91933
+     90366
     ],
     "adj": [
+     1675,
      400,
      -153,
      811,
-     -820,
-     5160
+     -820
     ]
    },
-   "data_date": "2026-12-11",
-   "last_ok": "2026-12-23T19:33:43+00:00",
-   "error": "SSLError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: /wps/wcm/connect/173b7dec-d6c6-4727-9f51-82e0f4138560/Para_Banka.pdf?MOD=AJPERES (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get "
+   "data_date": "2026-12-18",
+   "last_ok": "2026-12-24T14:50:19+00:00",
+   "error": null
   }
  },
  "meta": {
   "altin_requests": {
    "2026-10": 8,
    "2026-11": 21,
-   "2026-12": 16
+   "2026-12": 17
   }
  }
 }
