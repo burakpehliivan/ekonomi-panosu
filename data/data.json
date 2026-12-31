@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31T15:16:49+00:00",
+ "generated": "2026-12-31T20:30:17+00:00",
  "ind": {
   "fed": {
    "label": "FED hedef faiz aralığı",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-   "error": null,
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://api.stlouisfed.org/fred/series/observations?series_id=DFEDTARU&api_key=***&file_type=json&sort_order=desc&limit=915",
    "payload": {
     "upper": 4.25,
     "lower": 4.0,
@@ -23,7 +23,7 @@
     "previous": 37.0
    },
    "data_date": "2026-12-31",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   },
   "ticari": {
@@ -36,7 +36,7 @@
     "previous_date": "2026-12-18"
    },
    "data_date": "2026-12-25",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   },
   "ihtiyac": {
@@ -49,7 +49,7 @@
     "previous_date": "2026-12-18"
    },
    "data_date": "2026-12-25",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   },
   "konut": {
@@ -62,7 +62,7 @@
     "previous_date": "2026-12-18"
    },
    "data_date": "2026-12-25",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   },
   "tcmb_usd": {
@@ -73,7 +73,7 @@
     "sell": 51.6922
    },
    "data_date": "2026-12-31",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   },
   "eurusd": {
@@ -105,7 +105,7 @@
     ]
    },
    "data_date": "2026-12-31",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   },
   "vix": {
@@ -143,7 +143,7 @@
     "direction": "asagi"
    },
    "data_date": "2026-12-30",
-   "last_ok": "2026-12-31T15:16:33+00:00"
+   "last_ok": "2026-12-31T20:30:03+00:00"
   },
   "spx": {
    "label": "S&P 500 EMA 9/14",
@@ -170,7 +170,7 @@
     "freq": "günlük kapanış (FRED SP500)"
    },
    "data_date": "2026-12-30",
-   "last_ok": "2026-12-31T15:16:33+00:00"
+   "last_ok": "2026-12-31T20:30:03+00:00"
   },
   "kapalicarsi": {
    "label": "Harem Altın USD (Altınapi)",
@@ -225,7 +225,7 @@
     ]
    },
    "data_date": "2026-12-25",
-   "last_ok": "2026-12-31T15:16:33+00:00",
+   "last_ok": "2026-12-31T20:30:03+00:00",
    "error": null
   }
  },
